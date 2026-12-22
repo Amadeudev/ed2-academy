@@ -1,0 +1,31 @@
+{
+  "unidades": [
+    { "id": 1, "nome": "Unidade 1", "tema": "Análise e ordenação" },
+    { "id": 2, "nome": "Unidade 2", "tema": "Hashing e árvores balanceadas" },
+    { "id": 3, "nome": "Unidade 3", "tema": "Grafos" }
+  ],
+  "modulos": [
+    { "id": "pre", "un": 1, "nome": "Introdução e pré-requisitos", "t": ["FU"], "pre": [] },
+    { "id": "analise", "un": 1, "nome": "Análise de complexidade", "t": ["AC"], "pre": ["pre"] },
+    { "id": "assintotica", "un": 1, "nome": "Notação assintótica", "t": ["AC"], "pre": ["analise"] },
+    { "id": "recorrencias", "un": 1, "nome": "Recorrências", "t": ["RE"], "pre": ["assintotica"] },
+    { "id": "ordenacao", "un": 1, "nome": "Algoritmos de ordenação", "t": ["OR"], "pre": ["recorrencias"] },
+    { "id": "heapsort", "un": 1, "nome": "HeapSort", "t": ["HS"], "pre": ["ordenacao"] },
+    { "id": "linear", "un": 1, "nome": "Ordenação linear", "t": ["OL"], "pre": ["ordenacao"] },
+    { "id": "hashing", "un": 2, "nome": "Hashing", "t": ["PM", "HA"], "pre": ["assintotica"] },
+    { "id": "avl", "un": 2, "nome": "Árvores AVL", "t": ["AV"], "pre": ["assintotica"] },
+    { "id": "rn", "un": 2, "nome": "Árvores Rubro-Negras", "t": ["RN"], "pre": ["avl"] },
+    { "id": "arvb", "un": 2, "nome": "Árvores B", "t": ["AB"], "pre": ["avl"] },
+    { "id": "grafos", "un": 3, "nome": "Introdução a grafos", "t": ["GR"], "pre": ["assintotica"] },
+    { "id": "bfs", "un": 3, "nome": "BFS", "t": ["BF"], "pre": ["grafos"] },
+    { "id": "dfs", "un": 3, "nome": "DFS", "t": ["DF"], "pre": ["bfs"] },
+    { "id": "topologica", "un": 3, "nome": "Ordenação topológica", "t": ["OT"], "pre": ["dfs"] },
+    { "id": "componentes", "un": 3, "nome": "Componentes conectados", "t": ["CC"], "pre": ["dfs"] },
+    { "id": "prim", "un": 3, "nome": "Prim", "t": ["PR", "MST"], "pre": ["bfs", "heapsort"] },
+    { "id": "kruskal", "un": 3, "nome": "Kruskal", "t": ["KR", "MST"], "pre": ["prim"] },
+    { "id": "dijkstra", "un": 3, "nome": "Dijkstra", "t": ["DJ"], "pre": ["prim"] },
+    { "id": "bellman", "un": 3, "nome": "Bellman-Ford", "t": ["BE"], "pre": ["dijkstra"] },
+    { "id": "floyd", "un": 3, "nome": "Floyd-Warshall", "t": ["FW"], "pre": ["bellman"] },
+    { "id": "fluxo", "un": 3, "nome": "Fluxo máximo", "t": ["FX"], "pre": ["bfs"] }
+  ]
+}
